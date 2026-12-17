@@ -1,6 +1,7 @@
 import json
 import os
 
+
 def save_json(path, lists):
     # os = Python talking to the operating system (files and folders)
     # makedirs makes a folder; exist_ok=True = "don't crash if it's already there"
@@ -22,6 +23,8 @@ def load_json(path):
         else:
             return []
     except json.JSONDecodeError:
-        print(f"{path} file is damaged, sir. Saved the damaged file as {path.replace(".json", "_broken.json")}.")
-        os.rename(path, path.replace('.json', '_broken.json'))
+        print(
+            f"{path} file is damaged, sir. Saved the damaged file as {path.replace('.json', '_broken.json')}."
+        )
+        os.rename(path, path.replace(".json", "_broken.json"))
         return []

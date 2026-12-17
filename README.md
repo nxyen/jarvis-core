@@ -63,3 +63,4 @@ python3 -m unittest
 ## What's next
 
 Phase 2: plugging in an AI, then an MCP server so the AI can read Jarvis Core's tasks and logs.
+- `mcp_server.py`: an MCP server with 3 tools (get_tasks, get_countdowns, get_log), so an AI assistant can read Jarvis Core's data
